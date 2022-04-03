@@ -15,5 +15,8 @@ HTML markdown
 
 JavaScript
 ```javascript
-Popup('.popup', '.open-popup', 'close-popup')
+Popup('.popup', '.open-popup', '.close-popup')
 ```
+
+Clicking on .open-popup adds the class ._popup-opened to .popup, clicking on .close-popup removes this class.
+You can hide or show .popup_wrapper by this class
